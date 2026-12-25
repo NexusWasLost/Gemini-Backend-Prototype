@@ -126,7 +126,7 @@ Below are all the valid endpoints and can be easily hit using the correct HTTP m
 
 ### Stripe integration screenshot
 
-[![Stripe-Integration.png](https://i.postimg.cc/Y2v6rFRF/Stripe-Integration.png)](https://postimg.cc/F1QdG72F)
+<img src="https://files.catbox.moe/l6zxoh.png" alt="Stripe integration screenshot">
 
 ---
 
@@ -164,5 +164,3 @@ Once the task is successfully added to the queue the user is returned with a pro
 ### Deployment
 
 Sadly I was not able to deploy it due to money concerns. I primarily tried to host it on [Render](https://render.com/) but the project consists of a background process, The Worker for handling Queued Tasks and sadly deploying a worker process on Render is not free so I decided not to deploy.
-
----
